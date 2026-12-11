@@ -1,4 +1,4 @@
-P<h2 align="center">Welcome to Arcadian Productions!</h2>
+<h2 align="center">Welcome to Arcadian Productions!</h2>
 
 ## Information
 Arcadian Productions is a team that create video games and mods for the community to enjoy.
