@@ -1,4 +1,4 @@
-<h2 align="center">Welcome to Arcadian Productions!</h2>
+P<h2 align="center">Welcome to Arcadian Productions!</h2>
 
 ## Information
 Arcadian Productions is a team that create video games and mods for the community to enjoy.
@@ -11,7 +11,7 @@ Arcadian Productions is proudly founded by Astra and Lune, alongside with the he
 ### Video Games
 - Project Dawn
 - Alchequest
-- Mega Man: Blue's Trap (Reimagining of Mega Man 5)
+- Mega Man: Prismatic(Mega Man Fan Game)
 
 ### Mods
 - Terraria: Arcadia Mod
